@@ -154,7 +154,7 @@ IF ~Global("GGDGMQA","GLOBAL",1) Global("GGDGMQGG","GLOBAL",1) !Dead("ggDalomin"
 END
 
 IF ~Global("GGDGMQA","GLOBAL",1) Global("GGDGMQGG","GLOBAL",1) !Dead("ggCeranan") GLOBAL("GGDGMQE","GLOBAL",0) GLOBAL("GGDGMQM","GLOBAL",0)~ THEN BEGIN 30
-	SAY @222 /* You return, but Dalomin, the Shadow Druid, still lives. */
+	SAY @235 /* You return, but Ceranan, the cleric of Lathander, still lives. */
 		++ @221 /* I'm working on it. */ GOTO 31
 		+~InParty("Jaheira") InParty("Cernd") CheckStatGT(Player1,15,CHR)~+ @218 /* I will not do this! Why don't we talk, instead? */ GOTO smiteTimeTrivial
 		+~!InParty("Jaheira") InParty("Cernd") CheckStatGT(Player1,15,CHR)~+ @218 /* I will not do this! Why don't we talk, instead? */ GOTO smiteTimeEasy		
